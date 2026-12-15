@@ -1,0 +1,35 @@
+{
+  "title": "Phonemic Transcription",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Armotus"
+    }
+  ],
+  "description": "<p>A simple phonemic transcriber for the American English language (with General American and Received Pronunciation phoneme sets including CMU, APA, MAPA, SAPA, EPA, MEPA, SEPA, and IPA).</p>\n<p>Live demo: <a href='https://armotus.github.io/phonemic-transcription/'>https://armotus.github.io/phonemic-transcription/</a></p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "phonemic",
+    "transcription",
+    "transcriber",
+    "phoneme",
+    "phonetic",
+    "phonology",
+    "phonological",
+    "allophone",
+    "alphabet",
+    "orthography",
+    "writing",
+    "syllable",
+    "ambisyllabicity",
+    "maximal onset principle",
+    "weak syllable principle",
+    "cmu",
+    "dictionary",
+    "language",
+    "javascript",
+    "html5"
+  ]
+}
